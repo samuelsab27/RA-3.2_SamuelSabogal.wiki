@@ -1,4 +1,4 @@
-# RA-3.1_SamuelSabogal
+# RA-3.2_SamuelSabogal
 # Gemelo Digital: Sistema Automatizado de Control de Nivel de Tanque (RA 2.3)
 
 ## 1. Descripción General y Objetivo
